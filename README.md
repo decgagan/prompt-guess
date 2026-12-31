@@ -4,6 +4,16 @@ A daily guessing game. Everyone sees the same AI-generated image and has **five 
 
 **Play:** <https://prompt-guess.pages.dev> (the first puzzle goes up on **9 November 2026**, UK time).
 
+## Screenshots
+
+### Puzzle
+
+![Prompt Guess puzzle showing the image and blanked prompt](docs/screenshots/puzzle.png)
+
+### Scored guesses
+
+![Prompt Guess with two guesses, their scores and a matched word](docs/screenshots/guess.png)
+
 A portfolio project by Dec, a data science student. The interesting part is the scorer: turning "how close is this guess?" into a number that agrees with people.
 
 ## How scoring works
